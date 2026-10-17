@@ -147,14 +147,14 @@ Interactive EV Charging Dashboard
 ``` text
 EV_Recommendation_Dashboard/
 │
-├── EV Recommendation Dashboard.xlsx
-├── EV-Industry-Charging-Recommendation-Dashboard.pptx
-├── Flow Diagram.png
 ├── Dashboard.png
 ├── Detailed error with Cleaning.png
-├── ev_charging_pink_theme.jpg
-├── EV-Industry-Charging-Recommendation-Dashboard.mp4
-└── README.md
+├── EV Recommendation Dashboard.mp4
+├── EV Recommendation Dashboard.pptx
+├── EV Recommendation Dashboard.xlsx
+├── Flow Diagram.png
+├── README.md
+└── ev_charging_pink_theme.jpg
 
 ```
 
