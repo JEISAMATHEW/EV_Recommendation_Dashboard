@@ -158,6 +158,16 @@ EV_Recommendation_Dashboard/
 
 ```
 
+## 🖼️ Screenshots
+
+**Flow Diagram**
+
+![Flow Diagram](FlowDiagram.png)
+
+**EV Recommendation Dashboard**
+
+![EV Recommendation Dashboard](Dashboard.png)
+
 ## 🎯 Business Value
 
 This solution can help EV drivers:
