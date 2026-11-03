@@ -160,10 +160,6 @@ EV_Recommendation_Dashboard/
 
 ## 🖼️ Screenshots
 
-**Flow Diagram**
-
-![Flow Diagram](Flow Diagram.png)
-
 **EV Recommendation Dashboard**
 
 ![EV Recommendation Dashboard](Dashboard.png)
