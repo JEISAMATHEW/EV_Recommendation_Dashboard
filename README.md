@@ -162,7 +162,7 @@ EV_Recommendation_Dashboard/
 
 **Flow Diagram**
 
-![Flow Diagram](FlowDiagram.png)
+![Flow Diagram](Flow Diagram.png)
 
 **EV Recommendation Dashboard**
 
