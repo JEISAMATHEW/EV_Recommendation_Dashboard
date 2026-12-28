@@ -149,7 +149,6 @@ EV_Recommendation_Dashboard/
 │
 ├── Dashboard.png
 ├── Detailed error with Cleaning.png
-├── EV Recommendation Dashboard.mp4
 ├── EV Recommendation Dashboard.pptx
 ├── EV Recommendation Dashboard.xlsx
 ├── Flow Diagram.png
